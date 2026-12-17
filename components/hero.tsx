@@ -1,5 +1,5 @@
 import { site } from "@/lib/site"
-import { CatMark, GithubMark, XLogo } from "./brand"
+import { CatMark, GithubMark, RobloxMark, XLogo } from "./brand"
 
 export function Hero() {
   return (
@@ -33,6 +33,15 @@ export function Hero() {
             >
               <XLogo className="size-5" />
               Follow on X
+            </a>
+            <a
+              href={site.links.roblox}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 rounded-md border-2 border-border bg-accent px-5 py-3 font-semibold text-accent-foreground shadow-block transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
+              <RobloxMark className="size-5" />
+              Follow on Roblox
             </a>
           </div>
         </div>

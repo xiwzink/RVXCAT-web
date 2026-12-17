@@ -6,6 +6,8 @@ export const site = {
   links: {
     x: "https://x.com/RVXCat",
     xHandle: "@RVXCat",
+    roblox:
+      "https://www.roblox.com/share?code=20e3438474e8af4199e0cc4022158ea7&type=Profile&source=ProfileShare&stamp=1797528025256",
     source: "https://github.com/xiwzink/RVXCat",
     issues: "https://github.com/xiwzink/RVXCat/issues",
     license: "https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12",
@@ -46,6 +48,6 @@ export const faqs = [
   },
   {
     q: "Where can I get updates or report a problem?",
-    a: "Follow @RVXCat on X for release news, and reach out there with bug reports or feature ideas.",
+    a: "Follow @RVXCat on X for release news, or follow the developer on Roblox. Reach out on X or open an issue on GitHub with bug reports or feature ideas.",
   },
 ] as const

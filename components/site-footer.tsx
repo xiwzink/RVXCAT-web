@@ -26,6 +26,11 @@ export function SiteFooter() {
             </a>
           </li>
           <li>
+            <a href={site.links.roblox} target="_blank" rel="noopener noreferrer" className="hover:text-accent">
+              Roblox
+            </a>
+          </li>
+          <li>
             <a href={site.links.license} target="_blank" rel="noopener noreferrer" className="hover:text-accent">
               Licence
             </a>

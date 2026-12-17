@@ -26,6 +26,14 @@ export function GithubMark({ className }: IconProps) {
   )
 }
 
+export function RobloxMark({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" fill="currentColor" fillRule="evenodd">
+      <path d="M5.2 1.5 22.5 6.2 17.8 22.5 1.5 17.8 6.2 1.5Zm5.4 8.1-1 3.8 3.8 1 1-3.8-3.8-1Z" transform="rotate(0 12 12)" />
+    </svg>
+  )
+}
+
 export function Wordmark() {
   return (
     <span className="flex items-center gap-2">
