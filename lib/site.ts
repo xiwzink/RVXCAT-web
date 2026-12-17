@@ -11,6 +11,7 @@ export const site = {
     source: "https://github.com/xiwzink/RVXCat",
     issues: "https://github.com/xiwzink/RVXCat/issues",
     license: "https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12",
+    licenseEs: "https://interoperable-europe.ec.europa.eu/es/collection/eupl/texto-de-la-eupl-eupl-12",
   },
 } as const
 
@@ -44,7 +45,7 @@ export const faqs = [
   },
   {
     q: "What does the EUPL-1.2 license mean for me?",
-    a: "You can use, study, modify and share RVXCat freely. If you distribute a modified version, it must stay open source under the EUPL or a compatible licence.",
+    a: "The EUPL is the European Union's own open source licence, published by the European Commission and legally valid in every official EU language, including Spanish. You can use, study, modify and share RVXCat freely. If you distribute a modified version, it must stay open source under the EUPL or a compatible licence.",
   },
   {
     q: "Where can I get updates or report a problem?",
