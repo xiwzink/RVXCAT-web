@@ -1,4 +1,4 @@
-import { Plus } from "lucide-react"
+import { ArrowUpRight, Plus } from "lucide-react"
 import { faqs } from "@/lib/site"
 
 export function Faq() {
@@ -21,7 +21,20 @@ export function Faq() {
                   aria-hidden="true"
                 />
               </summary>
-              <p className="px-5 pb-5 text-muted-foreground">{item.a}</p>
+              <div className="flex flex-col items-start gap-3 px-5 pb-5">
+                <p className="text-muted-foreground">{item.a}</p>
+                {item.link ? (
+                  <a
+                    href={item.link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-md border-2 border-border bg-secondary px-3 py-2 text-sm font-bold text-secondary-foreground shadow-block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                  >
+                    {item.link.label}
+                    <ArrowUpRight className="size-4" aria-hidden="true" />
+                  </a>
+                ) : null}
+              </div>
             </details>
           ))}
         </div>

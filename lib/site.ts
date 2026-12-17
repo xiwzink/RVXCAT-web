@@ -33,10 +33,32 @@ export const features = [
   },
 ] as const
 
-export const faqs = [
+export type Faq = {
+  q: string
+  a: string
+  link?: { label: string; href: string }
+}
+
+export const faqs: readonly Faq[] = [
   {
     q: "Is RVXCat made by Roblox?",
     a: "No. RVXCat is an independent, community project and is not affiliated with, endorsed by, or sponsored by Roblox Corporation.",
+  },
+  {
+    q: "Is RVXCat safe?",
+    a: "We think so, but don't just take our word for it. RVXCat is fully open source, so you can read the source code yourself, check exactly what it does, and decide whether you trust it before installing.",
+    link: {
+      label: "View the source code on GitHub",
+      href: site.links.source,
+    },
+  },
+  {
+    q: "Can I contribute or report a bug?",
+    a: "Yes. Anyone can open an issue with a bug report or an idea, or send a pull request with a fix. The whole project lives on GitHub.",
+    link: {
+      label: "Open an issue on GitHub",
+      href: site.links.issues,
+    },
   },
   {
     q: "Is it free?",
