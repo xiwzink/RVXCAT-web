@@ -10,8 +10,7 @@ export const site = {
       "https://www.roblox.com/share?code=20e3438474e8af4199e0cc4022158ea7&type=Profile&source=ProfileShare&stamp=1797528025256",
     source: "https://github.com/xiwzink/RVXCat",
     issues: "https://github.com/xiwzink/RVXCat/issues",
-    license: "https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12",
-    licenseEs: "https://interoperable-europe.ec.europa.eu/es/collection/eupl/texto-de-la-eupl-eupl-12",
+    license: "https://github.com/xiwzink/RVXCat/blob/main/LICENSE",
   },
 } as const
 

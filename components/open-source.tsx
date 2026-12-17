@@ -34,16 +34,6 @@ export function OpenSource() {
           >
             Read the licence
           </a>
-          <a
-            href={site.links.licenseEs}
-            target="_blank"
-            rel="noopener noreferrer"
-            lang="es"
-            hrefLang="es"
-            className="flex items-center justify-center rounded-md border-2 border-border bg-card px-5 py-3 font-semibold text-card-foreground shadow-block transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-          >
-            Licencia en español
-          </a>
         </div>
       </div>
     </section>
