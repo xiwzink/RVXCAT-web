@@ -11,6 +11,7 @@ export const site = {
     source: "https://github.com/xiwzink/RVXCat",
     issues: "https://github.com/xiwzink/RVXCat/issues",
     license: "https://github.com/xiwzink/RVXCat/blob/main/LICENSE",
+    discord: "" as string,
   },
 } as const
 
@@ -63,6 +64,19 @@ export const faqs: readonly Faq[] = [
   {
     q: "Is it free?",
     a: "Yes. RVXCat is free and open source software released under the European Union Public Licence, version 1.2 (EUPL-1.2).",
+  },
+  {
+    q: "Is RVXCat available on Mozilla Firefox?",
+    a: "Yes. RVXCat is available for Firefox through Mozilla Add-ons.",
+  },
+  {
+    q: "Does RVXCat have a Discord server?",
+    a: site.links.discord
+      ? "Yes. Join the community server to chat, share ideas, get help and follow what's coming next."
+      : "Yes, RVXCat has a Discord community. The invite link is being added here shortly.",
+    link: site.links.discord
+      ? { label: "Join the Discord server", href: site.links.discord }
+      : undefined,
   },
   {
     q: "What does the EUPL-1.2 license mean for me?",
